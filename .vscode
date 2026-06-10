@@ -1,0 +1,5 @@
+{
+    "python.defaultInterpreterPath": "/путь/к/твоему/venv/bin/python",
+    "python.analysis.extraPaths": ["."],
+    "python.autoComplete.extraPaths": ["."]
+}
